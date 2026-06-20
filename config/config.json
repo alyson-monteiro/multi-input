@@ -1,0 +1,19 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5050,
+    "client_queue_size": 1000,
+    "heartbeat_interval_seconds": 5
+  },
+  "client": {
+    "server_host": "127.0.0.1",
+    "server_port": 5050,
+    "reconnect_interval_seconds": 3,
+    "socket_timeout_seconds": 15
+  },
+  "capture": {
+    "enabled_keyboard": true,
+    "enabled_mouse": true
+  }
+}
+

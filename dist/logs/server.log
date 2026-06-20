@@ -1,0 +1,8 @@
+2026-06-20 09:07:31 [INFO] multi_input_sync.server: Server listening on 0.0.0.0:5050
+2026-06-20 09:07:51 [INFO] multi_input_sync.server: Server stopped
+2026-06-20 17:48:38 [INFO] multi_input_sync.server: Server listening on 192.168.0.41:5050
+2026-06-20 17:49:27 [INFO] multi_input_sync.server: Client connected: 192.168.0.206:49963
+2026-06-20 17:53:18 [INFO] multi_input_sync.server: Server stopped
+2026-06-20 17:53:23 [INFO] multi_input_sync.server: Server listening on 192.168.0.41:5050
+2026-06-20 17:53:24 [INFO] multi_input_sync.server: Client connected: 192.168.0.206:58952
+2026-06-20 17:53:28 [INFO] multi_input_sync.server: Server stopped
